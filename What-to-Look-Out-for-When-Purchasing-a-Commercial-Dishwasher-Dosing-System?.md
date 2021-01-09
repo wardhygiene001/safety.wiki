@@ -35,4 +35,4 @@ Compact in design, pre-wired for easy installation and with the option to set an
 
 To find out more about the Quantura range, contact us @ 01 5047022 today and a member of the team will support you based on your businesses needs.
 
-Get more information visit us:- https://www.wardhygiene.com/buying-a-dishwash-dosing-system-guide
+**Get more information visit us:-** https://www.wardhygiene.com/buying-a-dishwash-dosing-system-guide
